@@ -1,5 +1,4 @@
 import re
-from typing import Optional
 from collections.abc import Iterable, Sequence
 
 from ..utilities.decorators import read_files
@@ -162,7 +161,7 @@ class PDBReader:
                 f.create_dataset(key, data=data)
 
 
-def main(argv: Optional[Sequence[str]] = None) -> int:
+def main(argv: Sequence[str] | None = None) -> int:
     import argparse
 
     parser = argparse.ArgumentParser("Convert yorick db to hdf5")

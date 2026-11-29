@@ -124,8 +124,8 @@ IMF_T = Optional[Literal["Salpeter", "Chabrier", "Kroupa", "von Dokkum", "Dave"]
 def add_luminosities(
     ds,
     imf: IMF_T = None,
-    fsps_params: Optional[dict] = None,
-    bands: Optional[list] = None,
+    fsps_params: dict | None = None,
+    bands: list | None = None,
     ptype: str = "star",
 ):
     if imf is None:

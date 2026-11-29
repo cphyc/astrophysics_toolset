@@ -27,7 +27,7 @@ classifiers = [
 keywords = [
     "astrophysics_toolset",
 ]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = [
     "cython-fortran-file>=0.2.2",
     "joblib>=1.0",
