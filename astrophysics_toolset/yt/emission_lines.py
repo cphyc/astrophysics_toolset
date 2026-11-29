@@ -3,7 +3,6 @@ from functools import partial
 from itertools import product
 from math import floor
 from pathlib import Path
-from typing import Optional, Union
 
 import numpy as np
 import unyt as u
@@ -168,8 +167,8 @@ class Isotope:
     symbol: str
     name: str
     mass_number: int
-    relative_atomic_mass: Union[float, None]
-    isotopic_composition: Union[float, None]
+    relative_atomic_mass: float | None
+    isotopic_composition: float | None
     standard_atomic_weight: float
     notes: str
 
@@ -451,7 +450,7 @@ def _create_hydrogen_emission(
 
 
 def create_emission_line(
-    ds, element: str, ionization_level: int, wavelength: Optional[float] = None
+    ds, element: str, ionization_level: int, wavelength: float | None = None
 ) -> list[tuple[str, str]]:
     # If electron number density is not found, create it from
     if ("gas", "electron_number_density") not in ds.derived_field_list:

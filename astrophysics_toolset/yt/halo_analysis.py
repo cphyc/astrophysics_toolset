@@ -1,5 +1,5 @@
 from bisect import bisect
-from typing import Union, Literal
+from typing import Literal
 from more_itertools import always_iterable
 
 import numpy as np
@@ -11,8 +11,8 @@ from .utils import conform_to_arr, conform_to_qty
 
 def shrinking_sphere(
     ds,
-    center: Union[tuple, unyt_array],
-    radius: Union[tuple, unyt_quantity],
+    center: tuple | unyt_array,
+    radius: tuple | unyt_quantity,
     *,
     center_on: str = "star",
     shrink_factor: float = 0.95,
